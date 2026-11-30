@@ -1,6 +1,26 @@
 {
-  "updated": "2026-11-27T17:26:01Z",
+  "updated": "2026-11-30T20:10:47Z",
   "briefings": [
+    {
+      "date": "2026-11-30",
+      "title": "Artifacts Become Apps, Agents Take the Desktop, and Copilot Gains a Governance Mirror",
+      "path": "briefings/2026-11-the-trust-layer-becomes-visible/2026-11-30-artifacts-become-apps-agents-take-the-desktop-and-copilot-ga.md",
+      "month_theme": "The Trust Layer Becomes Visible",
+      "month_key": "2026-11",
+      "excerpt": "The 48 hours ending November 30, 2026 are defined by four simultaneous surface-expansion and governance events: Anthropic completing the most consequential extension of its artifact model to date —",
+      "products": [
+        "Claude",
+        "ChatGPT",
+        "Gemini",
+        "Copilot",
+        "Grok",
+        "Perplexity"
+      ],
+      "themes": [
+        "Trust & Safety",
+        "Browser & Computer Use"
+      ]
+    },
     {
       "date": "2026-11-27",
       "title": "Duet Goes Global, Meters Merge, and Cowork Learns to Suggest",
