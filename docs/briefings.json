@@ -1,6 +1,26 @@
 {
-  "updated": "2026-11-30T20:10:47Z",
+  "updated": "2026-12-02T04:18:52Z",
   "briefings": [
+    {
+      "date": "2026-12-02",
+      "title": "Claude Lands on Your Wrist, Cursor Becomes Grok Build, and Comet's Privacy Toggle Breaks Down",
+      "path": "briefings/2026-12-ai-finds-its-surfaces/2026-12-02-claude-lands-on-your-wrist-cursor-becomes-grok-build-and-com.md",
+      "month_theme": "Ai Finds Its Surfaces",
+      "month_key": "2026-12",
+      "excerpt": "The 48 hours ending December 2, 2026 are defined by four simultaneous surface-expansion and trust-design events: Anthropic executing the category's most consequential wearable-interface launch of the month —",
+      "products": [
+        "Claude",
+        "ChatGPT",
+        "Gemini",
+        "Copilot",
+        "Grok",
+        "Perplexity"
+      ],
+      "themes": [
+        "Trust & Safety",
+        "Agentic Workflows"
+      ]
+    },
     {
       "date": "2026-11-30",
       "title": "Artifacts Become Apps, Agents Take the Desktop, and Copilot Gains a Governance Mirror",

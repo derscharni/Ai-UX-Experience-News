@@ -5,8 +5,23 @@
   <link>https://derscharni.github.io/Ai-UX-Experience-News/</link>
   <description>Daily briefings tracking UX and interaction design across the leading AI agents.</description>
   <language>en</language>
-  <lastBuildDate>Mon, 30 Nov 2026 20:10:47 GMT</lastBuildDate>
-  <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
+  <lastBuildDate>Wed, 02 Dec 2026 04:18:52 GMT</lastBuildDate>
+  <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
+  <item>
+    <title>Claude Lands on Your Wrist, Cursor Becomes Grok Build, and Comet's Privacy Toggle Breaks Down</title>
+    <link>https://derscharni.github.io/Ai-UX-Experience-News/#briefings%2F2026-12-ai-finds-its-surfaces%2F2026-12-02-claude-lands-on-your-wrist-cursor-becomes-grok-build-and-com.md</link>
+    <guid isPermaLink="true">https://derscharni.github.io/Ai-UX-Experience-News/#briefings%2F2026-12-ai-finds-its-surfaces%2F2026-12-02-claude-lands-on-your-wrist-cursor-becomes-grok-build-and-com.md</guid>
+    <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
+    <description>The 48 hours ending December 2, 2026 are defined by four simultaneous surface-expansion and trust-design events: Anthropic executing the category's most consequential wearable-interface launch of the month —</description>
+    <category>Claude</category>
+    <category>ChatGPT</category>
+    <category>Gemini</category>
+    <category>Copilot</category>
+    <category>Grok</category>
+    <category>Perplexity</category>
+    <category>Trust &amp; Safety</category>
+    <category>Agentic Workflows</category>
+  </item>
   <item>
     <title>Artifacts Become Apps, Agents Take the Desktop, and Copilot Gains a Governance Mirror</title>
     <link>https://derscharni.github.io/Ai-UX-Experience-News/#briefings%2F2026-11-the-trust-layer-becomes-visible%2F2026-11-30-artifacts-become-apps-agents-take-the-desktop-and-copilot-ga.md</link>
@@ -891,21 +906,6 @@
     <category>Perplexity</category>
     <category>Trust &amp; Safety</category>
     <category>Enterprise &amp; Governance</category>
-  </item>
-  <item>
-    <title>Surface Consolidations, Ambient Overlay Redesigns, and the Voice Agent Threshold</title>
-    <link>https://derscharni.github.io/Ai-UX-Experience-News/#briefings%2F2026-08-the-ambient-surface-takes-over%2F2026-08-03-surface-consolidations-ambient-overlay-redesigns-and-the-voi.md</link>
-    <guid isPermaLink="true">https://derscharni.github.io/Ai-UX-Experience-News/#briefings%2F2026-08-the-ambient-surface-takes-over%2F2026-08-03-surface-consolidations-ambient-overlay-redesigns-and-the-voi.md</guid>
-    <pubDate>Mon, 03 Aug 2026 00:00:00 GMT</pubDate>
-    <description>The 48 hours ending August 3 are defined by a single structural thesis playing out across four separate platforms simultaneously: the standalone AI product surface is dying, and the ambient-embedded surface is winning. Google delivers the m</description>
-    <category>Claude</category>
-    <category>ChatGPT</category>
-    <category>Gemini</category>
-    <category>Copilot</category>
-    <category>Grok</category>
-    <category>Perplexity</category>
-    <category>Trust &amp; Safety</category>
-    <category>Browser &amp; Computer Use</category>
   </item>
 </channel>
 </rss>
