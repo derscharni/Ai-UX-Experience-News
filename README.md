@@ -209,6 +209,9 @@ _Briefings are added automatically as they are generated._
 *   [2026-11-27 - Duet Goes Global, Meters Merge, and Cowork Learns to Suggest](briefings/2026-11-the-trust-layer-becomes-visible/2026-11-27-duet-goes-global-meters-merge-and-cowork-learns-to-suggest.md)
 *   [2026-11-30 - Artifacts Become Apps, Agents Take the Desktop, and Copilot Gains a Governance Mirror](briefings/2026-11-the-trust-layer-becomes-visible/2026-11-30-artifacts-become-apps-agents-take-the-desktop-and-copilot-ga.md)
 
+### December 2026 — *AI Finds Its Surfaces* (`briefings/2026-12-ai-finds-its-surfaces/`)
+*   [2026-12-02 - Claude Lands on Your Wrist, Cursor Becomes Grok Build, and Comet's Privacy Toggle Breaks Down](briefings/2026-12-ai-finds-its-surfaces/2026-12-02-claude-lands-on-your-wrist-cursor-becomes-grok-build-and-com.md)
+
 ## Monthly Management Summaries
 
 To provide a high-level overview of the most significant themes and shifts in the agentic ecosystem, concise management summaries (1-2 pages) are available at the top level of this repository. These documents synthesize the daily briefings to highlight the macro trends shaping the future of human-computer interaction.
