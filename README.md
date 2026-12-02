@@ -225,6 +225,8 @@ To provide a high-level overview of the most significant themes and shifts in th
 
 *   [**October 2026 Summary**](summary-2026-10.md): Details the colonization of live work environments by always-on agentic infrastructure, the emergence of compute sovereignty and supply-chain integrity as first-class UX concerns, and the industry's recognition that scaling agent capability across every workspace surface demands equally ambitious governance, transparency, and legibility at every layer of the stack.
 
+*   [**November 2026 Summary**](summary-2026-11.md): Details the industry-wide consolidation around graduated-authority agent governance, the default-on reckoning that reframed design from enabling capabilities to containing and auditing them, and the emergence of legibility-first trust architectures built into agent authority structures before—rather than after—production deployment.
+
 
 ## Automation
 
