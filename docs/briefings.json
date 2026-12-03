@@ -1,6 +1,26 @@
 {
-  "updated": "2026-12-02T04:18:52Z",
+  "updated": "2026-12-03T08:56:23Z",
   "briefings": [
+    {
+      "date": "2026-12-03",
+      "title": "Agents Go Everywhere, Dots Come to the Masses, and Perplexity Publishes Its Attacker's Playbook",
+      "path": "briefings/2026-12-ai-finds-its-surfaces/2026-12-03-agents-go-everywhere-dots-come-to-the-masses-and-perplexity.md",
+      "month_theme": "Ai Finds Its Surfaces",
+      "month_key": "2026-12",
+      "excerpt": "The 48 hours ending December 3, 2026 are defined by four simultaneous surface-expansion and trust-infrastructure events: Anthropic executing its most consequential agentic-infrastructure advance of the month —",
+      "products": [
+        "Claude",
+        "ChatGPT",
+        "Gemini",
+        "Copilot",
+        "Grok",
+        "Perplexity"
+      ],
+      "themes": [
+        "Agentic Workflows",
+        "Trust & Safety"
+      ]
+    },
     {
       "date": "2026-12-02",
       "title": "Claude Lands on Your Wrist, Cursor Becomes Grok Build, and Comet's Privacy Toggle Breaks Down",
@@ -3060,6 +3080,10 @@
     }
   ],
   "summaries": [
+    {
+      "month": "2026-11",
+      "path": "summary-2026-11.md"
+    },
     {
       "month": "2026-10",
       "path": "summary-2026-10.md"

@@ -5,8 +5,23 @@
   <link>https://derscharni.github.io/Ai-UX-Experience-News/</link>
   <description>Daily briefings tracking UX and interaction design across the leading AI agents.</description>
   <language>en</language>
-  <lastBuildDate>Wed, 02 Dec 2026 04:18:52 GMT</lastBuildDate>
-  <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
+  <lastBuildDate>Thu, 03 Dec 2026 08:56:23 GMT</lastBuildDate>
+  <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
+  <item>
+    <title>Agents Go Everywhere, Dots Come to the Masses, and Perplexity Publishes Its Attacker's Playbook</title>
+    <link>https://derscharni.github.io/Ai-UX-Experience-News/#briefings%2F2026-12-ai-finds-its-surfaces%2F2026-12-03-agents-go-everywhere-dots-come-to-the-masses-and-perplexity.md</link>
+    <guid isPermaLink="true">https://derscharni.github.io/Ai-UX-Experience-News/#briefings%2F2026-12-ai-finds-its-surfaces%2F2026-12-03-agents-go-everywhere-dots-come-to-the-masses-and-perplexity.md</guid>
+    <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
+    <description>The 48 hours ending December 3, 2026 are defined by four simultaneous surface-expansion and trust-infrastructure events: Anthropic executing its most consequential agentic-infrastructure advance of the month —</description>
+    <category>Claude</category>
+    <category>ChatGPT</category>
+    <category>Gemini</category>
+    <category>Copilot</category>
+    <category>Grok</category>
+    <category>Perplexity</category>
+    <category>Agentic Workflows</category>
+    <category>Trust &amp; Safety</category>
+  </item>
   <item>
     <title>Claude Lands on Your Wrist, Cursor Becomes Grok Build, and Comet's Privacy Toggle Breaks Down</title>
     <link>https://derscharni.github.io/Ai-UX-Experience-News/#briefings%2F2026-12-ai-finds-its-surfaces%2F2026-12-02-claude-lands-on-your-wrist-cursor-becomes-grok-build-and-com.md</link>
@@ -883,21 +898,6 @@
     <guid isPermaLink="true">https://derscharni.github.io/Ai-UX-Experience-News/#briefings%2F2026-08-the-ambient-surface-takes-over%2F2026-08-10-safety-defaults-flipped-identity-layers-launched-and-the-ima.md</guid>
     <pubDate>Mon, 10 Aug 2026 00:00:00 GMT</pubDate>
     <description>The 48 hours ending August 10 are defined by a single quiet but profound shift in the human-agent control relationship: every major platform in this window is moving a default that previously required a human to say yes and replacing it wit</description>
-    <category>Claude</category>
-    <category>ChatGPT</category>
-    <category>Gemini</category>
-    <category>Copilot</category>
-    <category>Grok</category>
-    <category>Perplexity</category>
-    <category>Trust &amp; Safety</category>
-    <category>Enterprise &amp; Governance</category>
-  </item>
-  <item>
-    <title>Voice-as-Agent-Controller, Inline Visuals, and the Compliance-First Recap</title>
-    <link>https://derscharni.github.io/Ai-UX-Experience-News/#briefings%2F2026-08-the-ambient-surface-takes-over%2F2026-08-04-voice-as-agent-controller-inline-visuals-and-the-compliance.md</link>
-    <guid isPermaLink="true">https://derscharni.github.io/Ai-UX-Experience-News/#briefings%2F2026-08-the-ambient-surface-takes-over%2F2026-08-04-voice-as-agent-controller-inline-visuals-and-the-compliance.md</guid>
-    <pubDate>Tue, 04 Aug 2026 00:00:00 GMT</pubDate>
-    <description>The 48 hours ending August 4 are shaped by four interaction-design inflection points happening simultaneously across the industry's major platforms: OpenAI has put voice directly inside the ChatGPT desktop app as a multi-agent controller — </description>
     <category>Claude</category>
     <category>ChatGPT</category>
     <category>Gemini</category>
