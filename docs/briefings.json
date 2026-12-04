@@ -1,6 +1,26 @@
 {
-  "updated": "2026-12-03T08:56:23Z",
+  "updated": "2026-12-04T15:51:20Z",
   "briefings": [
+    {
+      "date": "2026-12-04",
+      "title": "Voice Goes Everywhere, Copilot Collapses Its Navigation, and Grok Build Firms Up Its MCP Handshake",
+      "path": "briefings/2026-12-ai-finds-its-surfaces/2026-12-04-voice-goes-everywhere-copilot-collapses-its-navigation-and-g.md",
+      "month_theme": "Ai Finds Its Surfaces",
+      "month_key": "2026-12",
+      "excerpt": "The 48 hours ending December 4, 2026 are defined by four simultaneous surface-expansion and infrastructure-hardening events: Google executing its most consequential multi-surface voice-agent launch of the month —",
+      "products": [
+        "Claude",
+        "ChatGPT",
+        "Gemini",
+        "Copilot",
+        "Grok",
+        "Perplexity"
+      ],
+      "themes": [
+        "Trust & Safety",
+        "Enterprise & Governance"
+      ]
+    },
     {
       "date": "2026-12-03",
       "title": "Agents Go Everywhere, Dots Come to the Masses, and Perplexity Publishes Its Attacker's Playbook",
