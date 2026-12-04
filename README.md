@@ -212,6 +212,7 @@ _Briefings are added automatically as they are generated._
 ### December 2026 — *AI Finds Its Surfaces* (`briefings/2026-12-ai-finds-its-surfaces/`)
 *   [2026-12-02 - Claude Lands on Your Wrist, Cursor Becomes Grok Build, and Comet's Privacy Toggle Breaks Down](briefings/2026-12-ai-finds-its-surfaces/2026-12-02-claude-lands-on-your-wrist-cursor-becomes-grok-build-and-com.md)
 *   [2026-12-03 - Agents Go Everywhere, Dots Come to the Masses, and Perplexity Publishes Its Attacker's Playbook](briefings/2026-12-ai-finds-its-surfaces/2026-12-03-agents-go-everywhere-dots-come-to-the-masses-and-perplexity.md)
+*   [2026-12-04 - Voice Goes Everywhere, Copilot Collapses Its Navigation, and Grok Build Firms Up Its MCP Handshake](briefings/2026-12-ai-finds-its-surfaces/2026-12-04-voice-goes-everywhere-copilot-collapses-its-navigation-and-g.md)
 
 ## Monthly Management Summaries
 
