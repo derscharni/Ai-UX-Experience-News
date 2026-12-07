@@ -1,6 +1,26 @@
 {
-  "updated": "2026-12-04T15:51:20Z",
+  "updated": "2026-12-07T20:43:55Z",
   "briefings": [
+    {
+      "date": "2026-12-07",
+      "title": "Standalone Apps Fold In, Voice Consolidates, and Agents Get New Trust Gates",
+      "path": "briefings/2026-12-ai-finds-its-surfaces/2026-12-07-standalone-apps-fold-in-voice-consolidates-and-agents-get-ne.md",
+      "month_theme": "Ai Finds Its Surfaces",
+      "month_key": "2026-12",
+      "excerpt": "The 48 hours ending December 7, 2026 are defined by four simultaneous surface-consolidation and trust-infrastructure events: Anthropic executing its most consequential interface-unification move of the month —",
+      "products": [
+        "Claude",
+        "ChatGPT",
+        "Gemini",
+        "Copilot",
+        "Grok",
+        "Perplexity"
+      ],
+      "themes": [
+        "Generative UI",
+        "Enterprise & Governance"
+      ]
+    },
     {
       "date": "2026-12-04",
       "title": "Voice Goes Everywhere, Copilot Collapses Its Navigation, and Grok Build Firms Up Its MCP Handshake",
