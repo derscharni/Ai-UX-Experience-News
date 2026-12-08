@@ -214,6 +214,7 @@ _Briefings are added automatically as they are generated._
 *   [2026-12-03 - Agents Go Everywhere, Dots Come to the Masses, and Perplexity Publishes Its Attacker's Playbook](briefings/2026-12-ai-finds-its-surfaces/2026-12-03-agents-go-everywhere-dots-come-to-the-masses-and-perplexity.md)
 *   [2026-12-04 - Voice Goes Everywhere, Copilot Collapses Its Navigation, and Grok Build Firms Up Its MCP Handshake](briefings/2026-12-ai-finds-its-surfaces/2026-12-04-voice-goes-everywhere-copilot-collapses-its-navigation-and-g.md)
 *   [2026-12-07 - Standalone Apps Fold In, Voice Consolidates, and Agents Get New Trust Gates](briefings/2026-12-ai-finds-its-surfaces/2026-12-07-standalone-apps-fold-in-voice-consolidates-and-agents-get-ne.md)
+*   [2026-12-08 - Model Selectors Thin Out, Agents Get Live Pages, and Copilot Lands in Windows Search](briefings/2026-12-ai-finds-its-surfaces/2026-12-08-model-selectors-thin-out-agents-get-live-pages-and-copilot-l.md)
 
 ## Monthly Management Summaries
 
