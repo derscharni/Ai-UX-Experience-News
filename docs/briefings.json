@@ -1,6 +1,26 @@
 {
-  "updated": "2026-12-08T19:29:43Z",
+  "updated": "2026-12-09T22:18:45Z",
   "briefings": [
+    {
+      "date": "2026-12-09",
+      "title": "Agents Get Email Addresses, Artifact Marketplaces Open, and Async Tools Break the Blocking Loop",
+      "path": "briefings/2026-12-ai-finds-its-surfaces/2026-12-09-agents-get-email-addresses-artifact-marketplaces-open-and-as.md",
+      "month_theme": "Ai Finds Its Surfaces",
+      "month_key": "2026-12",
+      "excerpt": "The 48 hours ending December 9, 2026 are defined by five simultaneous agentic-identity, artifact-distribution, and temporal-UX events: Anthropic executing its most consequential workspace-sharing and developer-infrastructure advance of the ",
+      "products": [
+        "Claude",
+        "ChatGPT",
+        "Gemini",
+        "Copilot",
+        "Grok",
+        "Perplexity"
+      ],
+      "themes": [
+        "Enterprise & Governance",
+        "Trust & Safety"
+      ]
+    },
     {
       "date": "2026-12-08",
       "title": "Model Selectors Thin Out, Agents Get Live Pages, and Copilot Lands in Windows Search",

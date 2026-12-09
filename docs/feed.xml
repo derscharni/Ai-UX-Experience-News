@@ -5,8 +5,23 @@
   <link>https://derscharni.github.io/Ai-UX-Experience-News/</link>
   <description>Daily briefings tracking UX and interaction design across the leading AI agents.</description>
   <language>en</language>
-  <lastBuildDate>Tue, 08 Dec 2026 19:29:43 GMT</lastBuildDate>
-  <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+  <lastBuildDate>Wed, 09 Dec 2026 22:18:45 GMT</lastBuildDate>
+  <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+  <item>
+    <title>Agents Get Email Addresses, Artifact Marketplaces Open, and Async Tools Break the Blocking Loop</title>
+    <link>https://derscharni.github.io/Ai-UX-Experience-News/#briefings%2F2026-12-ai-finds-its-surfaces%2F2026-12-09-agents-get-email-addresses-artifact-marketplaces-open-and-as.md</link>
+    <guid isPermaLink="true">https://derscharni.github.io/Ai-UX-Experience-News/#briefings%2F2026-12-ai-finds-its-surfaces%2F2026-12-09-agents-get-email-addresses-artifact-marketplaces-open-and-as.md</guid>
+    <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+    <description>The 48 hours ending December 9, 2026 are defined by five simultaneous agentic-identity, artifact-distribution, and temporal-UX events: Anthropic executing its most consequential workspace-sharing and developer-infrastructure advance of the </description>
+    <category>Claude</category>
+    <category>ChatGPT</category>
+    <category>Gemini</category>
+    <category>Copilot</category>
+    <category>Grok</category>
+    <category>Perplexity</category>
+    <category>Enterprise &amp; Governance</category>
+    <category>Trust &amp; Safety</category>
+  </item>
   <item>
     <title>Model Selectors Thin Out, Agents Get Live Pages, and Copilot Lands in Windows Search</title>
     <link>https://derscharni.github.io/Ai-UX-Experience-News/#briefings%2F2026-12-ai-finds-its-surfaces%2F2026-12-08-model-selectors-thin-out-agents-get-live-pages-and-copilot-l.md</link>
@@ -883,21 +898,6 @@
     <guid isPermaLink="true">https://derscharni.github.io/Ai-UX-Experience-News/#briefings%2F2026-08-the-ambient-surface-takes-over%2F2026-08-14-subagent-defaults-app-consolidation-and-the-permission-inver.md</guid>
     <pubDate>Fri, 14 Aug 2026 00:00:00 GMT</pubDate>
     <description>The 48 hours ending August 14 are defined by three interlocking design bets about where the human-agent permission boundary should sit — and one platform consolidation that surgically removes the features that failed to find their place on </description>
-    <category>Claude</category>
-    <category>ChatGPT</category>
-    <category>Gemini</category>
-    <category>Copilot</category>
-    <category>Grok</category>
-    <category>Perplexity</category>
-    <category>Trust &amp; Safety</category>
-    <category>Agentic Workflows</category>
-  </item>
-  <item>
-    <title>Auto Mode Defaults, Connected Ecosystems, and the Long-Running Agent</title>
-    <link>https://derscharni.github.io/Ai-UX-Experience-News/#briefings%2F2026-08-the-ambient-surface-takes-over%2F2026-08-13-auto-mode-defaults-connected-ecosystems-and-the-long-running.md</link>
-    <guid isPermaLink="true">https://derscharni.github.io/Ai-UX-Experience-News/#briefings%2F2026-08-the-ambient-surface-takes-over%2F2026-08-13-auto-mode-defaults-connected-ecosystems-and-the-long-running.md</guid>
-    <pubDate>Thu, 13 Aug 2026 00:00:00 GMT</pubDate>
-    <description>The 48 hours ending August 13 are shaped by four converging design pressures that each answer a different version of the same question: how much should an AI agent do before it pauses for a human? Anthropic executes the most consequential p</description>
     <category>Claude</category>
     <category>ChatGPT</category>
     <category>Gemini</category>
