@@ -215,6 +215,7 @@ _Briefings are added automatically as they are generated._
 *   [2026-12-04 - Voice Goes Everywhere, Copilot Collapses Its Navigation, and Grok Build Firms Up Its MCP Handshake](briefings/2026-12-ai-finds-its-surfaces/2026-12-04-voice-goes-everywhere-copilot-collapses-its-navigation-and-g.md)
 *   [2026-12-07 - Standalone Apps Fold In, Voice Consolidates, and Agents Get New Trust Gates](briefings/2026-12-ai-finds-its-surfaces/2026-12-07-standalone-apps-fold-in-voice-consolidates-and-agents-get-ne.md)
 *   [2026-12-08 - Model Selectors Thin Out, Agents Get Live Pages, and Copilot Lands in Windows Search](briefings/2026-12-ai-finds-its-surfaces/2026-12-08-model-selectors-thin-out-agents-get-live-pages-and-copilot-l.md)
+*   [2026-12-09 - Agents Get Email Addresses, Artifact Marketplaces Open, and Async Tools Break the Blocking Loop](briefings/2026-12-ai-finds-its-surfaces/2026-12-09-agents-get-email-addresses-artifact-marketplaces-open-and-as.md)
 
 ## Monthly Management Summaries
 
