@@ -5,8 +5,23 @@
   <link>https://derscharni.github.io/Ai-UX-Experience-News/</link>
   <description>Daily briefings tracking UX and interaction design across the leading AI agents.</description>
   <language>en</language>
-  <lastBuildDate>Wed, 09 Dec 2026 22:18:45 GMT</lastBuildDate>
-  <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+  <lastBuildDate>Thu, 10 Dec 2026 23:59:51 GMT</lastBuildDate>
+  <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+  <item>
+    <title>Agents Lose Their Bloat, Get Local Legs, and Learn When to Stop and Ask</title>
+    <link>https://derscharni.github.io/Ai-UX-Experience-News/#briefings%2F2026-12-ai-finds-its-surfaces%2F2026-12-10-agents-lose-their-bloat-get-local-legs-and-learn-when-to-sto.md</link>
+    <guid isPermaLink="true">https://derscharni.github.io/Ai-UX-Experience-News/#briefings%2F2026-12-ai-finds-its-surfaces%2F2026-12-10-agents-lose-their-bloat-get-local-legs-and-learn-when-to-sto.md</guid>
+    <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+    <description>The 48 hours ending December 10, 2026 are defined by five simultaneous agentic-configuration, local-deployment, and clarification-interaction events: Anthropic publishing its most consequential prompt-engineering guidance of the month — "Un</description>
+    <category>Claude</category>
+    <category>ChatGPT</category>
+    <category>Gemini</category>
+    <category>Copilot</category>
+    <category>Grok</category>
+    <category>Perplexity</category>
+    <category>Trust &amp; Safety</category>
+    <category>Enterprise &amp; Governance</category>
+  </item>
   <item>
     <title>Agents Get Email Addresses, Artifact Marketplaces Open, and Async Tools Break the Blocking Loop</title>
     <link>https://derscharni.github.io/Ai-UX-Experience-News/#briefings%2F2026-12-ai-finds-its-surfaces%2F2026-12-09-agents-get-email-addresses-artifact-marketplaces-open-and-as.md</link>
@@ -891,21 +906,6 @@
     <category>Perplexity</category>
     <category>Enterprise &amp; Governance</category>
     <category>Generative UI</category>
-  </item>
-  <item>
-    <title>Subagent Defaults, App Consolidation, and the Permission Inversion</title>
-    <link>https://derscharni.github.io/Ai-UX-Experience-News/#briefings%2F2026-08-the-ambient-surface-takes-over%2F2026-08-14-subagent-defaults-app-consolidation-and-the-permission-inver.md</link>
-    <guid isPermaLink="true">https://derscharni.github.io/Ai-UX-Experience-News/#briefings%2F2026-08-the-ambient-surface-takes-over%2F2026-08-14-subagent-defaults-app-consolidation-and-the-permission-inver.md</guid>
-    <pubDate>Fri, 14 Aug 2026 00:00:00 GMT</pubDate>
-    <description>The 48 hours ending August 14 are defined by three interlocking design bets about where the human-agent permission boundary should sit — and one platform consolidation that surgically removes the features that failed to find their place on </description>
-    <category>Claude</category>
-    <category>ChatGPT</category>
-    <category>Gemini</category>
-    <category>Copilot</category>
-    <category>Grok</category>
-    <category>Perplexity</category>
-    <category>Trust &amp; Safety</category>
-    <category>Agentic Workflows</category>
   </item>
 </channel>
 </rss>

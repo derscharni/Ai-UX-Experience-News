@@ -1,6 +1,26 @@
 {
-  "updated": "2026-12-09T22:18:45Z",
+  "updated": "2026-12-10T23:59:51Z",
   "briefings": [
+    {
+      "date": "2026-12-10",
+      "title": "Agents Lose Their Bloat, Get Local Legs, and Learn When to Stop and Ask",
+      "path": "briefings/2026-12-ai-finds-its-surfaces/2026-12-10-agents-lose-their-bloat-get-local-legs-and-learn-when-to-sto.md",
+      "month_theme": "Ai Finds Its Surfaces",
+      "month_key": "2026-12",
+      "excerpt": "The 48 hours ending December 10, 2026 are defined by five simultaneous agentic-configuration, local-deployment, and clarification-interaction events: Anthropic publishing its most consequential prompt-engineering guidance of the month — \"Un",
+      "products": [
+        "Claude",
+        "ChatGPT",
+        "Gemini",
+        "Copilot",
+        "Grok",
+        "Perplexity"
+      ],
+      "themes": [
+        "Trust & Safety",
+        "Enterprise & Governance"
+      ]
+    },
     {
       "date": "2026-12-09",
       "title": "Agents Get Email Addresses, Artifact Marketplaces Open, and Async Tools Break the Blocking Loop",
