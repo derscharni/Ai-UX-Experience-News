@@ -5,8 +5,23 @@
   <link>https://derscharni.github.io/Ai-UX-Experience-News/</link>
   <description>Daily briefings tracking UX and interaction design across the leading AI agents.</description>
   <language>en</language>
-  <lastBuildDate>Thu, 10 Dec 2026 23:59:51 GMT</lastBuildDate>
-  <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+  <lastBuildDate>Sat, 12 Dec 2026 00:25:11 GMT</lastBuildDate>
+  <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
+  <item>
+    <title>Proactive Agents Go Broad, Models Run for Days, and Voice Finds the Floor</title>
+    <link>https://derscharni.github.io/Ai-UX-Experience-News/#briefings%2F2026-12-ai-finds-its-surfaces%2F2026-12-12-proactive-agents-go-broad-models-run-for-days-and-voice-find.md</link>
+    <guid isPermaLink="true">https://derscharni.github.io/Ai-UX-Experience-News/#briefings%2F2026-12-ai-finds-its-surfaces%2F2026-12-12-proactive-agents-go-broad-models-run-for-days-and-voice-find.md</guid>
+    <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
+    <description>The 48 hours ending December 12, 2026 are defined by five simultaneous proactive-agent, persistent-execution, and perceptual-interface events: Anthropic completing its most consequential agentic-access expansion of the month —</description>
+    <category>Claude</category>
+    <category>ChatGPT</category>
+    <category>Gemini</category>
+    <category>Copilot</category>
+    <category>Grok</category>
+    <category>Perplexity</category>
+    <category>Agentic Workflows</category>
+    <category>Trust &amp; Safety</category>
+  </item>
   <item>
     <title>Agents Lose Their Bloat, Get Local Legs, and Learn When to Stop and Ask</title>
     <link>https://derscharni.github.io/Ai-UX-Experience-News/#briefings%2F2026-12-ai-finds-its-surfaces%2F2026-12-10-agents-lose-their-bloat-get-local-legs-and-learn-when-to-sto.md</link>
@@ -891,21 +906,6 @@
     <category>Perplexity</category>
     <category>Enterprise &amp; Governance</category>
     <category>Trust &amp; Safety</category>
-  </item>
-  <item>
-    <title>Provenance Signals, Generative Canvases, and the Ambient Desktop Agent</title>
-    <link>https://derscharni.github.io/Ai-UX-Experience-News/#briefings%2F2026-08-the-ambient-surface-takes-over%2F2026-08-17-provenance-signals-generative-canvases-and-the-ambient-deskt.md</link>
-    <guid isPermaLink="true">https://derscharni.github.io/Ai-UX-Experience-News/#briefings%2F2026-08-the-ambient-surface-takes-over%2F2026-08-17-provenance-signals-generative-canvases-and-the-ambient-deskt.md</guid>
-    <pubDate>Mon, 17 Aug 2026 00:00:00 GMT</pubDate>
-    <description>The 48 hours ending August 17 are shaped by four distinct but converging design bets about what AI agents should leave behind — in the workspace, on the filesystem, and in the output itself. Anthropic makes its most consequential trust-tran</description>
-    <category>Claude</category>
-    <category>ChatGPT</category>
-    <category>Gemini</category>
-    <category>Copilot</category>
-    <category>Grok</category>
-    <category>Perplexity</category>
-    <category>Enterprise &amp; Governance</category>
-    <category>Generative UI</category>
   </item>
 </channel>
 </rss>

@@ -1,6 +1,26 @@
 {
-  "updated": "2026-12-10T23:59:51Z",
+  "updated": "2026-12-12T00:25:11Z",
   "briefings": [
+    {
+      "date": "2026-12-12",
+      "title": "Proactive Agents Go Broad, Models Run for Days, and Voice Finds the Floor",
+      "path": "briefings/2026-12-ai-finds-its-surfaces/2026-12-12-proactive-agents-go-broad-models-run-for-days-and-voice-find.md",
+      "month_theme": "Ai Finds Its Surfaces",
+      "month_key": "2026-12",
+      "excerpt": "The 48 hours ending December 12, 2026 are defined by five simultaneous proactive-agent, persistent-execution, and perceptual-interface events: Anthropic completing its most consequential agentic-access expansion of the month —",
+      "products": [
+        "Claude",
+        "ChatGPT",
+        "Gemini",
+        "Copilot",
+        "Grok",
+        "Perplexity"
+      ],
+      "themes": [
+        "Agentic Workflows",
+        "Trust & Safety"
+      ]
+    },
     {
       "date": "2026-12-10",
       "title": "Agents Lose Their Bloat, Get Local Legs, and Learn When to Stop and Ask",
