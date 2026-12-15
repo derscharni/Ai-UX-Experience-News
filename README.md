@@ -218,6 +218,7 @@ _Briefings are added automatically as they are generated._
 *   [2026-12-09 - Agents Get Email Addresses, Artifact Marketplaces Open, and Async Tools Break the Blocking Loop](briefings/2026-12-ai-finds-its-surfaces/2026-12-09-agents-get-email-addresses-artifact-marketplaces-open-and-as.md)
 *   [2026-12-10 - Agents Lose Their Bloat, Get Local Legs, and Learn When to Stop and Ask](briefings/2026-12-ai-finds-its-surfaces/2026-12-10-agents-lose-their-bloat-get-local-legs-and-learn-when-to-sto.md)
 *   [2026-12-12 - Proactive Agents Go Broad, Models Run for Days, and Voice Finds the Floor](briefings/2026-12-ai-finds-its-surfaces/2026-12-12-proactive-agents-go-broad-models-run-for-days-and-voice-find.md)
+*   [2026-12-15 - Interfaces Collapse, Agents Go Ambient, and Computer Use Goes Live](briefings/2026-12-ai-finds-its-surfaces/2026-12-15-interfaces-collapse-agents-go-ambient-and-computer-use-goes.md)
 
 ## Monthly Management Summaries
 
