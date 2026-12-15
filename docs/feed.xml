@@ -5,8 +5,23 @@
   <link>https://derscharni.github.io/Ai-UX-Experience-News/</link>
   <description>Daily briefings tracking UX and interaction design across the leading AI agents.</description>
   <language>en</language>
-  <lastBuildDate>Sat, 12 Dec 2026 00:25:11 GMT</lastBuildDate>
-  <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
+  <lastBuildDate>Tue, 15 Dec 2026 03:29:45 GMT</lastBuildDate>
+  <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+  <item>
+    <title>Interfaces Collapse, Agents Go Ambient, and Computer Use Goes Live</title>
+    <link>https://derscharni.github.io/Ai-UX-Experience-News/#briefings%2F2026-12-ai-finds-its-surfaces%2F2026-12-15-interfaces-collapse-agents-go-ambient-and-computer-use-goes.md</link>
+    <guid isPermaLink="true">https://derscharni.github.io/Ai-UX-Experience-News/#briefings%2F2026-12-ai-finds-its-surfaces%2F2026-12-15-interfaces-collapse-agents-go-ambient-and-computer-use-goes.md</guid>
+    <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+    <description>The 48 hours ending December 15, 2026 are defined by four simultaneous interface-unification, ambient-agent, and computer-use events: Anthropic shipping its most consequential generative-UI expansion of the month —</description>
+    <category>Claude</category>
+    <category>ChatGPT</category>
+    <category>Gemini</category>
+    <category>Copilot</category>
+    <category>Grok</category>
+    <category>Perplexity</category>
+    <category>Enterprise &amp; Governance</category>
+    <category>Trust &amp; Safety</category>
+  </item>
   <item>
     <title>Proactive Agents Go Broad, Models Run for Days, and Voice Finds the Floor</title>
     <link>https://derscharni.github.io/Ai-UX-Experience-News/#briefings%2F2026-12-ai-finds-its-surfaces%2F2026-12-12-proactive-agents-go-broad-models-run-for-days-and-voice-find.md</link>
@@ -883,21 +898,6 @@
     <guid isPermaLink="true">https://derscharni.github.io/Ai-UX-Experience-News/#briefings%2F2026-08-the-ambient-surface-takes-over%2F2026-08-19-retirement-cadence-self-hosted-agents-and-the-governance-bui.md</guid>
     <pubDate>Wed, 19 Aug 2026 00:00:00 GMT</pubDate>
     <description>The 48 hours ending August 19 are shaped by a platform-wide pattern: every major AI agent product is simultaneously retiring its weakest consumer-facing experiments while hardening the enterprise governance infrastructure that underlies its</description>
-    <category>Claude</category>
-    <category>ChatGPT</category>
-    <category>Gemini</category>
-    <category>Copilot</category>
-    <category>Grok</category>
-    <category>Perplexity</category>
-    <category>Enterprise &amp; Governance</category>
-    <category>Trust &amp; Safety</category>
-  </item>
-  <item>
-    <title>Super App Scaffolding, Push-Event Agents, and the API Unification Wave</title>
-    <link>https://derscharni.github.io/Ai-UX-Experience-News/#briefings%2F2026-08-the-ambient-surface-takes-over%2F2026-08-18-super-app-scaffolding-push-event-agents-and-the-api-unificat.md</link>
-    <guid isPermaLink="true">https://derscharni.github.io/Ai-UX-Experience-News/#briefings%2F2026-08-the-ambient-surface-takes-over%2F2026-08-18-super-app-scaffolding-push-event-agents-and-the-api-unificat.md</guid>
-    <pubDate>Tue, 18 Aug 2026 00:00:00 GMT</pubDate>
-    <description>The 48 hours ending August 18 are shaped by four overlapping design bets about where platforms draw the line between what an agent does invisibly and what it surfaces to a human — and by one retirement day that lands exactly on schedule. Mi</description>
     <category>Claude</category>
     <category>ChatGPT</category>
     <category>Gemini</category>
