@@ -1,6 +1,26 @@
 {
-  "updated": "2026-12-15T03:29:45Z",
+  "updated": "2026-12-16T02:56:09Z",
   "briefings": [
+    {
+      "date": "2026-12-16",
+      "title": "Standalone Apps Die, Agents Shop Autonomously, and Voice Goes Bimodal",
+      "path": "briefings/2026-12-ai-finds-its-surfaces/2026-12-16-standalone-apps-die-agents-shop-autonomously-and-voice-goes.md",
+      "month_theme": "Ai Finds Its Surfaces",
+      "month_key": "2026-12",
+      "excerpt": "The 48 hours ending December 16, 2026 are defined by four simultaneous surface-consolidation, ambient-agent, and interaction-modality events: Anthropic completing its most consequential app-consolidation event of the month —",
+      "products": [
+        "Claude",
+        "ChatGPT",
+        "Gemini",
+        "Copilot",
+        "Grok",
+        "Perplexity"
+      ],
+      "themes": [
+        "Memory & Context",
+        "Trust & Safety"
+      ]
+    },
     {
       "date": "2026-12-15",
       "title": "Interfaces Collapse, Agents Go Ambient, and Computer Use Goes Live",
