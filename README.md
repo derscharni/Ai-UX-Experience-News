@@ -219,6 +219,7 @@ _Briefings are added automatically as they are generated._
 *   [2026-12-10 - Agents Lose Their Bloat, Get Local Legs, and Learn When to Stop and Ask](briefings/2026-12-ai-finds-its-surfaces/2026-12-10-agents-lose-their-bloat-get-local-legs-and-learn-when-to-sto.md)
 *   [2026-12-12 - Proactive Agents Go Broad, Models Run for Days, and Voice Finds the Floor](briefings/2026-12-ai-finds-its-surfaces/2026-12-12-proactive-agents-go-broad-models-run-for-days-and-voice-find.md)
 *   [2026-12-15 - Interfaces Collapse, Agents Go Ambient, and Computer Use Goes Live](briefings/2026-12-ai-finds-its-surfaces/2026-12-15-interfaces-collapse-agents-go-ambient-and-computer-use-goes.md)
+*   [2026-12-16 - Standalone Apps Die, Agents Shop Autonomously, and Voice Goes Bimodal](briefings/2026-12-ai-finds-its-surfaces/2026-12-16-standalone-apps-die-agents-shop-autonomously-and-voice-goes.md)
 
 ## Monthly Management Summaries
 
