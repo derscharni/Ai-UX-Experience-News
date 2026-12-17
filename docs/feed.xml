@@ -5,8 +5,23 @@
   <link>https://derscharni.github.io/Ai-UX-Experience-News/</link>
   <description>Daily briefings tracking UX and interaction design across the leading AI agents.</description>
   <language>en</language>
-  <lastBuildDate>Wed, 16 Dec 2026 17:52:32 GMT</lastBuildDate>
-  <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
+  <lastBuildDate>Thu, 17 Dec 2026 14:10:19 GMT</lastBuildDate>
+  <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+  <item>
+    <title>Proactive Agents Auto-Activate, Voice Breaks the Turn, and Multi-Agent Teams Ship</title>
+    <link>https://derscharni.github.io/Ai-UX-Experience-News/#briefings%2F2026-12-ai-finds-its-surfaces%2F2026-12-17-proactive-agents-auto-activate-voice-breaks-the-turn-and-mul.md</link>
+    <guid isPermaLink="true">https://derscharni.github.io/Ai-UX-Experience-News/#briefings%2F2026-12-ai-finds-its-surfaces%2F2026-12-17-proactive-agents-auto-activate-voice-breaks-the-turn-and-mul.md</guid>
+    <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+    <description>The 48 hours ending December 17, 2026 are defined by four simultaneous proactive-agent activation, voice-interaction, and multi-agent collaboration events: Anthropic completing its most consequential organisational rollout of the month —</description>
+    <category>Claude</category>
+    <category>ChatGPT</category>
+    <category>Gemini</category>
+    <category>Copilot</category>
+    <category>Grok</category>
+    <category>Perplexity</category>
+    <category>Enterprise &amp; Governance</category>
+    <category>Trust &amp; Safety</category>
+  </item>
   <item>
     <title>Standalone Apps Die, Agents Shop Autonomously, and Voice Goes Bimodal</title>
     <link>https://derscharni.github.io/Ai-UX-Experience-News/#briefings%2F2026-12-ai-finds-its-surfaces%2F2026-12-16-standalone-apps-die-agents-shop-autonomously-and-voice-goes.md</link>
@@ -891,21 +906,6 @@
     <category>Perplexity</category>
     <category>Trust &amp; Safety</category>
     <category>Agentic Workflows</category>
-  </item>
-  <item>
-    <title>Output Verbosity, Teen Safety Rails, and the Generative Canvas Surge</title>
-    <link>https://derscharni.github.io/Ai-UX-Experience-News/#briefings%2F2026-08-the-ambient-surface-takes-over%2F2026-08-20-output-verbosity-teen-safety-rails-and-the-generative-canvas.md</link>
-    <guid isPermaLink="true">https://derscharni.github.io/Ai-UX-Experience-News/#briefings%2F2026-08-the-ambient-surface-takes-over%2F2026-08-20-output-verbosity-teen-safety-rails-and-the-generative-canvas.md</guid>
-    <pubDate>Thu, 20 Aug 2026 00:00:00 GMT</pubDate>
-    <description>The 48 hours ending August 20 are defined by four simultaneous UX bets on where an agent's voice ends and the user's experience begins — with every major platform shipping something that changes how much agents say, show, or assume. Claude/</description>
-    <category>Claude</category>
-    <category>ChatGPT</category>
-    <category>Gemini</category>
-    <category>Copilot</category>
-    <category>Grok</category>
-    <category>Perplexity</category>
-    <category>Trust &amp; Safety</category>
-    <category>Enterprise &amp; Governance</category>
   </item>
 </channel>
 </rss>
