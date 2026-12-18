@@ -221,6 +221,7 @@ _Briefings are added automatically as they are generated._
 *   [2026-12-15 - Interfaces Collapse, Agents Go Ambient, and Computer Use Goes Live](briefings/2026-12-ai-finds-its-surfaces/2026-12-15-interfaces-collapse-agents-go-ambient-and-computer-use-goes.md)
 *   [2026-12-16 - Standalone Apps Die, Agents Shop Autonomously, and Voice Goes Bimodal](briefings/2026-12-ai-finds-its-surfaces/2026-12-16-standalone-apps-die-agents-shop-autonomously-and-voice-goes.md)
 *   [2026-12-17 - Proactive Agents Auto-Activate, Voice Breaks the Turn, and Multi-Agent Teams Ship](briefings/2026-12-ai-finds-its-surfaces/2026-12-17-proactive-agents-auto-activate-voice-breaks-the-turn-and-mul.md)
+*   [2026-12-18 - Agents Escape the Chat Box and Dictate the Desktop](briefings/2026-12-ai-finds-its-surfaces/2026-12-18-agents-escape-the-chat-box-and-dictate-the-desktop.md)
 
 ## Monthly Management Summaries
 
