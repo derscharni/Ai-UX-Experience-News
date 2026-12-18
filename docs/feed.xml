@@ -5,8 +5,23 @@
   <link>https://derscharni.github.io/Ai-UX-Experience-News/</link>
   <description>Daily briefings tracking UX and interaction design across the leading AI agents.</description>
   <language>en</language>
-  <lastBuildDate>Thu, 17 Dec 2026 14:10:19 GMT</lastBuildDate>
-  <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+  <lastBuildDate>Fri, 18 Dec 2026 13:47:44 GMT</lastBuildDate>
+  <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+  <item>
+    <title>Agents Escape the Chat Box and Dictate the Desktop</title>
+    <link>https://derscharni.github.io/Ai-UX-Experience-News/#briefings%2F2026-12-ai-finds-its-surfaces%2F2026-12-18-agents-escape-the-chat-box-and-dictate-the-desktop.md</link>
+    <guid isPermaLink="true">https://derscharni.github.io/Ai-UX-Experience-News/#briefings%2F2026-12-ai-finds-its-surfaces%2F2026-12-18-agents-escape-the-chat-box-and-dictate-the-desktop.md</guid>
+    <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+    <description>The 48 hours ending December 18, 2026 are defined by three simultaneous surface-expansion and ambient-agent events: Anthropic completing its most consequential canvas-consolidation and ambient-input week of the quarter —</description>
+    <category>Claude</category>
+    <category>ChatGPT</category>
+    <category>Gemini</category>
+    <category>Copilot</category>
+    <category>Grok</category>
+    <category>Perplexity</category>
+    <category>Trust &amp; Safety</category>
+    <category>Agentic Workflows</category>
+  </item>
   <item>
     <title>Proactive Agents Auto-Activate, Voice Breaks the Turn, and Multi-Agent Teams Ship</title>
     <link>https://derscharni.github.io/Ai-UX-Experience-News/#briefings%2F2026-12-ai-finds-its-surfaces%2F2026-12-17-proactive-agents-auto-activate-voice-breaks-the-turn-and-mul.md</link>
@@ -891,21 +906,6 @@
     <category>Perplexity</category>
     <category>Agentic Workflows</category>
     <category>Trust &amp; Safety</category>
-  </item>
-  <item>
-    <title>Ambient Agents, iMessage Access, and AI Output Provenance</title>
-    <link>https://derscharni.github.io/Ai-UX-Experience-News/#briefings%2F2026-08-the-ambient-surface-takes-over%2F2026-08-21-ambient-agents-imessage-access-and-ai-output-provenance.md</link>
-    <guid isPermaLink="true">https://derscharni.github.io/Ai-UX-Experience-News/#briefings%2F2026-08-the-ambient-surface-takes-over%2F2026-08-21-ambient-agents-imessage-access-and-ai-output-provenance.md</guid>
-    <pubDate>Fri, 21 Aug 2026 00:00:00 GMT</pubDate>
-    <description>The 48 hours ending August 21 are shaped by a single macro-UX tension playing out simultaneously on every platform: the push to make AI agents more deeply embedded in the fabric of the human's existing environment — and the governance quest</description>
-    <category>Claude</category>
-    <category>ChatGPT</category>
-    <category>Gemini</category>
-    <category>Copilot</category>
-    <category>Grok</category>
-    <category>Perplexity</category>
-    <category>Trust &amp; Safety</category>
-    <category>Agentic Workflows</category>
   </item>
 </channel>
 </rss>

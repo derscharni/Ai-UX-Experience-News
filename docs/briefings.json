@@ -1,6 +1,26 @@
 {
-  "updated": "2026-12-17T14:10:19Z",
+  "updated": "2026-12-18T13:47:44Z",
   "briefings": [
+    {
+      "date": "2026-12-18",
+      "title": "Agents Escape the Chat Box and Dictate the Desktop",
+      "path": "briefings/2026-12-ai-finds-its-surfaces/2026-12-18-agents-escape-the-chat-box-and-dictate-the-desktop.md",
+      "month_theme": "Ai Finds Its Surfaces",
+      "month_key": "2026-12",
+      "excerpt": "The 48 hours ending December 18, 2026 are defined by three simultaneous surface-expansion and ambient-agent events: Anthropic completing its most consequential canvas-consolidation and ambient-input week of the quarter —",
+      "products": [
+        "Claude",
+        "ChatGPT",
+        "Gemini",
+        "Copilot",
+        "Grok",
+        "Perplexity"
+      ],
+      "themes": [
+        "Trust & Safety",
+        "Agentic Workflows"
+      ]
+    },
     {
       "date": "2026-12-17",
       "title": "Proactive Agents Auto-Activate, Voice Breaks the Turn, and Multi-Agent Teams Ship",
