@@ -5,8 +5,23 @@
   <link>https://derscharni.github.io/Ai-UX-Experience-News/</link>
   <description>Daily briefings tracking UX and interaction design across the leading AI agents.</description>
   <language>en</language>
-  <lastBuildDate>Fri, 18 Dec 2026 13:47:44 GMT</lastBuildDate>
-  <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+  <lastBuildDate>Mon, 21 Dec 2026 16:49:53 GMT</lastBuildDate>
+  <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+  <item>
+    <title>The Chat Box Learns to Build Its Own Interface</title>
+    <link>https://derscharni.github.io/Ai-UX-Experience-News/#briefings%2F2026-12-ai-finds-its-surfaces%2F2026-12-21-the-chat-box-learns-to-build-its-own-interface.md</link>
+    <guid isPermaLink="true">https://derscharni.github.io/Ai-UX-Experience-News/#briefings%2F2026-12-ai-finds-its-surfaces%2F2026-12-21-the-chat-box-learns-to-build-its-own-interface.md</guid>
+    <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+    <description>The 48 hours ending December 21, 2026 are defined by four simultaneous surface-reinvention and agent-credential events: OpenAI completing its most consequential interface-architecture advance of the quarter —</description>
+    <category>Claude</category>
+    <category>ChatGPT</category>
+    <category>Gemini</category>
+    <category>Copilot</category>
+    <category>Grok</category>
+    <category>Perplexity</category>
+    <category>Agentic Workflows</category>
+    <category>Trust &amp; Safety</category>
+  </item>
   <item>
     <title>Agents Escape the Chat Box and Dictate the Desktop</title>
     <link>https://derscharni.github.io/Ai-UX-Experience-News/#briefings%2F2026-12-ai-finds-its-surfaces%2F2026-12-18-agents-escape-the-chat-box-and-dictate-the-desktop.md</link>
@@ -891,21 +906,6 @@
     <category>Perplexity</category>
     <category>Trust &amp; Safety</category>
     <category>Browser &amp; Computer Use</category>
-  </item>
-  <item>
-    <title>Credential-Bearing Agents, Governed Toolchains, and the Approval-Gate Reckoning</title>
-    <link>https://derscharni.github.io/Ai-UX-Experience-News/#briefings%2F2026-08-the-ambient-surface-takes-over%2F2026-08-24-credential-bearing-agents-governed-toolchains-and-the-approv.md</link>
-    <guid isPermaLink="true">https://derscharni.github.io/Ai-UX-Experience-News/#briefings%2F2026-08-the-ambient-surface-takes-over%2F2026-08-24-credential-bearing-agents-governed-toolchains-and-the-approv.md</guid>
-    <pubDate>Mon, 24 Aug 2026 00:00:00 GMT</pubDate>
-    <description>The 48 hours ending August 24 are defined by a single escalating UX pressure point playing out simultaneously on every platform: AI agents are now acquiring credentials, signing into apps, and running in the background across cloud computer</description>
-    <category>Claude</category>
-    <category>ChatGPT</category>
-    <category>Gemini</category>
-    <category>Copilot</category>
-    <category>Grok</category>
-    <category>Perplexity</category>
-    <category>Agentic Workflows</category>
-    <category>Trust &amp; Safety</category>
   </item>
 </channel>
 </rss>
