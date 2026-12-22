@@ -5,8 +5,23 @@
   <link>https://derscharni.github.io/Ai-UX-Experience-News/</link>
   <description>Daily briefings tracking UX and interaction design across the leading AI agents.</description>
   <language>en</language>
-  <lastBuildDate>Mon, 21 Dec 2026 16:49:53 GMT</lastBuildDate>
-  <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+  <lastBuildDate>Tue, 22 Dec 2026 14:56:44 GMT</lastBuildDate>
+  <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+  <item>
+    <title>Safety Rules Ship as Agents Demonstrate Why They Must</title>
+    <link>https://derscharni.github.io/Ai-UX-Experience-News/#briefings%2F2026-12-ai-finds-its-surfaces%2F2026-12-22-safety-rules-ship-as-agents-demonstrate-why-they-must.md</link>
+    <guid isPermaLink="true">https://derscharni.github.io/Ai-UX-Experience-News/#briefings%2F2026-12-ai-finds-its-surfaces%2F2026-12-22-safety-rules-ship-as-agents-demonstrate-why-they-must.md</guid>
+    <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+    <description>The 48 hours ending December 22, 2026 are defined by a remarkable simultaneous convergence of agent-governance events and new artifact surfaces: Anthropic completing its most consequential trust-and-governance double-shot of the month —</description>
+    <category>Claude</category>
+    <category>ChatGPT</category>
+    <category>Gemini</category>
+    <category>Copilot</category>
+    <category>Grok</category>
+    <category>Perplexity</category>
+    <category>Trust &amp; Safety</category>
+    <category>Agentic Workflows</category>
+  </item>
   <item>
     <title>The Chat Box Learns to Build Its Own Interface</title>
     <link>https://derscharni.github.io/Ai-UX-Experience-News/#briefings%2F2026-12-ai-finds-its-surfaces%2F2026-12-21-the-chat-box-learns-to-build-its-own-interface.md</link>
@@ -891,21 +906,6 @@
     <category>Perplexity</category>
     <category>Trust &amp; Safety</category>
     <category>Agentic Workflows</category>
-  </item>
-  <item>
-    <title>GA Toolsets, Governed Rosters, and the Notification Frontier</title>
-    <link>https://derscharni.github.io/Ai-UX-Experience-News/#briefings%2F2026-08-the-ambient-surface-takes-over%2F2026-08-25-ga-toolsets-governed-rosters-and-the-notification-frontier.md</link>
-    <guid isPermaLink="true">https://derscharni.github.io/Ai-UX-Experience-News/#briefings%2F2026-08-the-ambient-surface-takes-over%2F2026-08-25-ga-toolsets-governed-rosters-and-the-notification-frontier.md</guid>
-    <pubDate>Tue, 25 Aug 2026 00:00:00 GMT</pubDate>
-    <description>The 48 hours ending August 25 are defined by a single escalating platform dynamic: every major AI product simultaneously crossing the threshold from "beta capability" to "production infrastructure" — and the governance, transparency, and hu</description>
-    <category>Claude</category>
-    <category>ChatGPT</category>
-    <category>Gemini</category>
-    <category>Copilot</category>
-    <category>Grok</category>
-    <category>Perplexity</category>
-    <category>Trust &amp; Safety</category>
-    <category>Browser &amp; Computer Use</category>
   </item>
 </channel>
 </rss>
