@@ -1,6 +1,26 @@
 {
-  "updated": "2026-12-22T14:56:44Z",
+  "updated": "2026-12-23T14:48:18Z",
   "briefings": [
+    {
+      "date": "2026-12-23",
+      "title": "Agents Get Eyes Inside Meetings, and a Guard Between Themselves and the World",
+      "path": "briefings/2026-12-ai-finds-its-surfaces/2026-12-23-agents-get-eyes-inside-meetings-and-a-guard-between-themselv.md",
+      "month_theme": "Ai Finds Its Surfaces",
+      "month_key": "2026-12",
+      "excerpt": "The 48 hours ending December 23, 2026 are defined by three simultaneous advances in how agents observe, communicate, and are governed: Anthropic completing its most consequential multi-agent coordination advance of the month —",
+      "products": [
+        "Claude",
+        "ChatGPT",
+        "Gemini",
+        "Copilot",
+        "Grok",
+        "Perplexity"
+      ],
+      "themes": [
+        "Trust & Safety",
+        "Agentic Workflows"
+      ]
+    },
     {
       "date": "2026-12-22",
       "title": "Safety Rules Ship as Agents Demonstrate Why They Must",
