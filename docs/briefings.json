@@ -1,6 +1,26 @@
 {
-  "updated": "2026-12-23T14:48:18Z",
+  "updated": "2026-12-24T14:48:25Z",
   "briefings": [
+    {
+      "date": "2026-12-24",
+      "title": "Oversight Stress-Tested as Agents Gain Sound, World-Building, and Holiday Headroom",
+      "path": "briefings/2026-12-ai-finds-its-surfaces/2026-12-24-oversight-stress-tested-as-agents-gain-sound-world-building.md",
+      "month_theme": "Ai Finds Its Surfaces",
+      "month_key": "2026-12",
+      "excerpt": "The 48 hours ending December 24, 2026 are defined by a category simultaneously stress-testing its own governance infrastructure and expanding the sensory and creative range of agents in users' hands: Anthropic arriving at the last-minute de",
+      "products": [
+        "Claude",
+        "ChatGPT",
+        "Gemini",
+        "Copilot",
+        "Grok",
+        "Perplexity"
+      ],
+      "themes": [
+        "Trust & Safety",
+        "Agentic Workflows"
+      ]
+    },
     {
       "date": "2026-12-23",
       "title": "Agents Get Eyes Inside Meetings, and a Guard Between Themselves and the World",

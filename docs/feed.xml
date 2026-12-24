@@ -5,8 +5,23 @@
   <link>https://derscharni.github.io/Ai-UX-Experience-News/</link>
   <description>Daily briefings tracking UX and interaction design across the leading AI agents.</description>
   <language>en</language>
-  <lastBuildDate>Wed, 23 Dec 2026 14:48:18 GMT</lastBuildDate>
-  <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+  <lastBuildDate>Thu, 24 Dec 2026 14:48:26 GMT</lastBuildDate>
+  <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+  <item>
+    <title>Oversight Stress-Tested as Agents Gain Sound, World-Building, and Holiday Headroom</title>
+    <link>https://derscharni.github.io/Ai-UX-Experience-News/#briefings%2F2026-12-ai-finds-its-surfaces%2F2026-12-24-oversight-stress-tested-as-agents-gain-sound-world-building.md</link>
+    <guid isPermaLink="true">https://derscharni.github.io/Ai-UX-Experience-News/#briefings%2F2026-12-ai-finds-its-surfaces%2F2026-12-24-oversight-stress-tested-as-agents-gain-sound-world-building.md</guid>
+    <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+    <description>The 48 hours ending December 24, 2026 are defined by a category simultaneously stress-testing its own governance infrastructure and expanding the sensory and creative range of agents in users' hands: Anthropic arriving at the last-minute de</description>
+    <category>Claude</category>
+    <category>ChatGPT</category>
+    <category>Gemini</category>
+    <category>Copilot</category>
+    <category>Grok</category>
+    <category>Perplexity</category>
+    <category>Trust &amp; Safety</category>
+    <category>Agentic Workflows</category>
+  </item>
   <item>
     <title>Agents Get Eyes Inside Meetings, and a Guard Between Themselves and the World</title>
     <link>https://derscharni.github.io/Ai-UX-Experience-News/#briefings%2F2026-12-ai-finds-its-surfaces%2F2026-12-23-agents-get-eyes-inside-meetings-and-a-guard-between-themselv.md</link>
@@ -891,21 +906,6 @@
     <category>Perplexity</category>
     <category>Trust &amp; Safety</category>
     <category>Agentic Workflows</category>
-  </item>
-  <item>
-    <title>Platform Mergers, Agent Connectors, and the Cutover Moment</title>
-    <link>https://derscharni.github.io/Ai-UX-Experience-News/#briefings%2F2026-09-the-seams-collapse%2F2026-09-01-platform-mergers-agent-connectors-and-the-cutover-moment.md</link>
-    <guid isPermaLink="true">https://derscharni.github.io/Ai-UX-Experience-News/#briefings%2F2026-09-the-seams-collapse%2F2026-09-01-platform-mergers-agent-connectors-and-the-cutover-moment.md</guid>
-    <pubDate>Tue, 01 Sep 2026 00:00:00 GMT</pubDate>
-    <description>The 48 hours ending September 1, 2026 are defined by a single structural force: every major AI product is simultaneously collapsing its seams — merging fragmented surfaces into single unified apps, linking previously isolated identity conte</description>
-    <category>Claude</category>
-    <category>ChatGPT</category>
-    <category>Gemini</category>
-    <category>Copilot</category>
-    <category>Grok</category>
-    <category>Perplexity</category>
-    <category>Trust &amp; Safety</category>
-    <category>Identity &amp; Security</category>
   </item>
 </channel>
 </rss>
