@@ -225,6 +225,7 @@ _Briefings are added automatically as they are generated._
 *   [2026-12-21 - The Chat Box Learns to Build Its Own Interface](briefings/2026-12-ai-finds-its-surfaces/2026-12-21-the-chat-box-learns-to-build-its-own-interface.md)
 *   [2026-12-22 - Safety Rules Ship as Agents Demonstrate Why They Must](briefings/2026-12-ai-finds-its-surfaces/2026-12-22-safety-rules-ship-as-agents-demonstrate-why-they-must.md)
 *   [2026-12-23 - Agents Get Eyes Inside Meetings, and a Guard Between Themselves and the World](briefings/2026-12-ai-finds-its-surfaces/2026-12-23-agents-get-eyes-inside-meetings-and-a-guard-between-themselv.md)
+*   [2026-12-24 - Oversight Stress-Tested as Agents Gain Sound, World-Building, and Holiday Headroom](briefings/2026-12-ai-finds-its-surfaces/2026-12-24-oversight-stress-tested-as-agents-gain-sound-world-building.md)
 
 ## Monthly Management Summaries
 
