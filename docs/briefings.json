@@ -1,6 +1,26 @@
 {
-  "updated": "2026-12-24T14:48:25Z",
+  "updated": "2026-12-25T14:41:30Z",
   "briefings": [
+    {
+      "date": "2026-12-25",
+      "title": "Agents Get Goal Coaches, Scrollable Overlays, and Holiday Headroom",
+      "path": "briefings/2026-12-ai-finds-its-surfaces/2026-12-25-agents-get-goal-coaches-scrollable-overlays-and-holiday-head.md",
+      "month_theme": "Ai Finds Its Surfaces",
+      "month_key": "2026-12",
+      "excerpt": "and Merry Christmas. The 48 hours ending December 25, 2026 are defined by a category simultaneously building new longitudinal interaction patterns for users entering the new year and deepening the ambient surfaces through which agents remai",
+      "products": [
+        "Claude",
+        "ChatGPT",
+        "Gemini",
+        "Copilot",
+        "Grok",
+        "Perplexity"
+      ],
+      "themes": [
+        "Agentic Workflows",
+        "Trust & Safety"
+      ]
+    },
     {
       "date": "2026-12-24",
       "title": "Oversight Stress-Tested as Agents Gain Sound, World-Building, and Holiday Headroom",

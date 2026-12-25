@@ -5,8 +5,23 @@
   <link>https://derscharni.github.io/Ai-UX-Experience-News/</link>
   <description>Daily briefings tracking UX and interaction design across the leading AI agents.</description>
   <language>en</language>
-  <lastBuildDate>Thu, 24 Dec 2026 14:48:26 GMT</lastBuildDate>
-  <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+  <lastBuildDate>Fri, 25 Dec 2026 14:41:30 GMT</lastBuildDate>
+  <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+  <item>
+    <title>Agents Get Goal Coaches, Scrollable Overlays, and Holiday Headroom</title>
+    <link>https://derscharni.github.io/Ai-UX-Experience-News/#briefings%2F2026-12-ai-finds-its-surfaces%2F2026-12-25-agents-get-goal-coaches-scrollable-overlays-and-holiday-head.md</link>
+    <guid isPermaLink="true">https://derscharni.github.io/Ai-UX-Experience-News/#briefings%2F2026-12-ai-finds-its-surfaces%2F2026-12-25-agents-get-goal-coaches-scrollable-overlays-and-holiday-head.md</guid>
+    <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+    <description>and Merry Christmas. The 48 hours ending December 25, 2026 are defined by a category simultaneously building new longitudinal interaction patterns for users entering the new year and deepening the ambient surfaces through which agents remai</description>
+    <category>Claude</category>
+    <category>ChatGPT</category>
+    <category>Gemini</category>
+    <category>Copilot</category>
+    <category>Grok</category>
+    <category>Perplexity</category>
+    <category>Agentic Workflows</category>
+    <category>Trust &amp; Safety</category>
+  </item>
   <item>
     <title>Oversight Stress-Tested as Agents Gain Sound, World-Building, and Holiday Headroom</title>
     <link>https://derscharni.github.io/Ai-UX-Experience-News/#briefings%2F2026-12-ai-finds-its-surfaces%2F2026-12-24-oversight-stress-tested-as-agents-gain-sound-world-building.md</link>
@@ -891,21 +906,6 @@
     <category>Perplexity</category>
     <category>Trust &amp; Safety</category>
     <category>Enterprise &amp; Governance</category>
-  </item>
-  <item>
-    <title>Model Upgrades, Generative UI, and the Proactive-Agent Threshold</title>
-    <link>https://derscharni.github.io/Ai-UX-Experience-News/#briefings%2F2026-09-the-seams-collapse%2F2026-09-02-model-upgrades-generative-ui-and-the-proactive-agent-thresho.md</link>
-    <guid isPermaLink="true">https://derscharni.github.io/Ai-UX-Experience-News/#briefings%2F2026-09-the-seams-collapse%2F2026-09-02-model-upgrades-generative-ui-and-the-proactive-agent-thresho.md</guid>
-    <pubDate>Wed, 02 Sep 2026 00:00:00 GMT</pubDate>
-    <description>The 48 hours ending September 2 are defined by a quiet but structurally decisive shift: every major platform simultaneously crossed the line from reactive agent — one that waits for a prompt — into proactive agent — one that initiates, esca</description>
-    <category>Claude</category>
-    <category>ChatGPT</category>
-    <category>Gemini</category>
-    <category>Copilot</category>
-    <category>Grok</category>
-    <category>Perplexity</category>
-    <category>Trust &amp; Safety</category>
-    <category>Agentic Workflows</category>
   </item>
 </channel>
 </rss>
