@@ -5,8 +5,23 @@
   <link>https://derscharni.github.io/Ai-UX-Experience-News/</link>
   <description>Daily briefings tracking UX and interaction design across the leading AI agents.</description>
   <language>en</language>
-  <lastBuildDate>Fri, 25 Dec 2026 14:41:30 GMT</lastBuildDate>
-  <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+  <lastBuildDate>Mon, 28 Dec 2026 17:41:35 GMT</lastBuildDate>
+  <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
+  <item>
+    <title>Clouds Clear, Then Cryptography Walls Go Up</title>
+    <link>https://derscharni.github.io/Ai-UX-Experience-News/#briefings%2F2026-12-ai-finds-its-surfaces%2F2026-12-28-clouds-clear-then-cryptography-walls-go-up.md</link>
+    <guid isPermaLink="true">https://derscharni.github.io/Ai-UX-Experience-News/#briefings%2F2026-12-ai-finds-its-surfaces%2F2026-12-28-clouds-clear-then-cryptography-walls-go-up.md</guid>
+    <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
+    <description>The 48 hours ending December 28, 2026 are defined by a category simultaneously dealing with the trust debts of the week — a cloud outage leaving files missing or damaged in Claude Code and Cowork sessions, and an industry-wide week of post-</description>
+    <category>Claude</category>
+    <category>ChatGPT</category>
+    <category>Gemini</category>
+    <category>Copilot</category>
+    <category>Grok</category>
+    <category>Perplexity</category>
+    <category>Trust &amp; Safety</category>
+    <category>Agentic Workflows</category>
+  </item>
   <item>
     <title>Agents Get Goal Coaches, Scrollable Overlays, and Holiday Headroom</title>
     <link>https://derscharni.github.io/Ai-UX-Experience-News/#briefings%2F2026-12-ai-finds-its-surfaces%2F2026-12-25-agents-get-goal-coaches-scrollable-overlays-and-holiday-head.md</link>
@@ -891,21 +906,6 @@
     <category>Perplexity</category>
     <category>Trust &amp; Safety</category>
     <category>Memory &amp; Context</category>
-  </item>
-  <item>
-    <title>Trust Checkpoints, Agentic Canvases, and the Voice-Command Migration</title>
-    <link>https://derscharni.github.io/Ai-UX-Experience-News/#briefings%2F2026-09-the-seams-collapse%2F2026-09-03-trust-checkpoints-agentic-canvases-and-the-voice-command-mig.md</link>
-    <guid isPermaLink="true">https://derscharni.github.io/Ai-UX-Experience-News/#briefings%2F2026-09-the-seams-collapse%2F2026-09-03-trust-checkpoints-agentic-canvases-and-the-voice-command-mig.md</guid>
-    <pubDate>Thu, 03 Sep 2026 00:00:00 GMT</pubDate>
-    <description>The 48 hours ending September 3, 2026 are defined by a decisive convergence on a single governance design question: who or what stands between an agent and its action, and how is that checkpoint made legible to operators, users, and auditor</description>
-    <category>Claude</category>
-    <category>ChatGPT</category>
-    <category>Gemini</category>
-    <category>Copilot</category>
-    <category>Grok</category>
-    <category>Perplexity</category>
-    <category>Trust &amp; Safety</category>
-    <category>Enterprise &amp; Governance</category>
   </item>
 </channel>
 </rss>

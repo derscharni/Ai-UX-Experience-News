@@ -1,6 +1,26 @@
 {
-  "updated": "2026-12-25T14:41:30Z",
+  "updated": "2026-12-28T17:41:35Z",
   "briefings": [
+    {
+      "date": "2026-12-28",
+      "title": "Clouds Clear, Then Cryptography Walls Go Up",
+      "path": "briefings/2026-12-ai-finds-its-surfaces/2026-12-28-clouds-clear-then-cryptography-walls-go-up.md",
+      "month_theme": "Ai Finds Its Surfaces",
+      "month_key": "2026-12",
+      "excerpt": "The 48 hours ending December 28, 2026 are defined by a category simultaneously dealing with the trust debts of the week — a cloud outage leaving files missing or damaged in Claude Code and Cowork sessions, and an industry-wide week of post-",
+      "products": [
+        "Claude",
+        "ChatGPT",
+        "Gemini",
+        "Copilot",
+        "Grok",
+        "Perplexity"
+      ],
+      "themes": [
+        "Trust & Safety",
+        "Agentic Workflows"
+      ]
+    },
     {
       "date": "2026-12-25",
       "title": "Agents Get Goal Coaches, Scrollable Overlays, and Holiday Headroom",
