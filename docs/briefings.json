@@ -1,6 +1,26 @@
 {
-  "updated": "2026-12-28T17:41:35Z",
+  "updated": "2026-12-29T15:45:55Z",
   "briefings": [
+    {
+      "date": "2026-12-29",
+      "title": "Trust Breaks, Then the Category Rebuilds It",
+      "path": "briefings/2026-12-ai-finds-its-surfaces/2026-12-29-trust-breaks-then-the-category-rebuilds-it.md",
+      "month_theme": "Ai Finds Its Surfaces",
+      "month_key": "2026-12",
+      "excerpt": "The 48 hours ending December 29, 2026 are defined by a category whose trust architecture is simultaneously under its most direct attack of the holiday week — Anthropic forced to remove Umber Finch, a hidden device-fingerprinting module disc",
+      "products": [
+        "Claude",
+        "ChatGPT",
+        "Gemini",
+        "Copilot",
+        "Grok",
+        "Perplexity"
+      ],
+      "themes": [
+        "Trust & Safety",
+        "Agentic Workflows"
+      ]
+    },
     {
       "date": "2026-12-28",
       "title": "Clouds Clear, Then Cryptography Walls Go Up",

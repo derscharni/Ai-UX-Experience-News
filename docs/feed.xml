@@ -5,8 +5,23 @@
   <link>https://derscharni.github.io/Ai-UX-Experience-News/</link>
   <description>Daily briefings tracking UX and interaction design across the leading AI agents.</description>
   <language>en</language>
-  <lastBuildDate>Mon, 28 Dec 2026 17:41:35 GMT</lastBuildDate>
-  <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
+  <lastBuildDate>Tue, 29 Dec 2026 15:45:55 GMT</lastBuildDate>
+  <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
+  <item>
+    <title>Trust Breaks, Then the Category Rebuilds It</title>
+    <link>https://derscharni.github.io/Ai-UX-Experience-News/#briefings%2F2026-12-ai-finds-its-surfaces%2F2026-12-29-trust-breaks-then-the-category-rebuilds-it.md</link>
+    <guid isPermaLink="true">https://derscharni.github.io/Ai-UX-Experience-News/#briefings%2F2026-12-ai-finds-its-surfaces%2F2026-12-29-trust-breaks-then-the-category-rebuilds-it.md</guid>
+    <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
+    <description>The 48 hours ending December 29, 2026 are defined by a category whose trust architecture is simultaneously under its most direct attack of the holiday week — Anthropic forced to remove Umber Finch, a hidden device-fingerprinting module disc</description>
+    <category>Claude</category>
+    <category>ChatGPT</category>
+    <category>Gemini</category>
+    <category>Copilot</category>
+    <category>Grok</category>
+    <category>Perplexity</category>
+    <category>Trust &amp; Safety</category>
+    <category>Agentic Workflows</category>
+  </item>
   <item>
     <title>Clouds Clear, Then Cryptography Walls Go Up</title>
     <link>https://derscharni.github.io/Ai-UX-Experience-News/#briefings%2F2026-12-ai-finds-its-surfaces%2F2026-12-28-clouds-clear-then-cryptography-walls-go-up.md</link>
@@ -891,21 +906,6 @@
     <category>Perplexity</category>
     <category>Trust &amp; Safety</category>
     <category>Enterprise &amp; Governance</category>
-  </item>
-  <item>
-    <title>Computer Use Goes Mainstream, Agent Persistence, and the Unified Surface</title>
-    <link>https://derscharni.github.io/Ai-UX-Experience-News/#briefings%2F2026-09-the-seams-collapse%2F2026-09-04-computer-use-goes-mainstream-agent-persistence-and-the-unifi.md</link>
-    <guid isPermaLink="true">https://derscharni.github.io/Ai-UX-Experience-News/#briefings%2F2026-09-the-seams-collapse%2F2026-09-04-computer-use-goes-mainstream-agent-persistence-and-the-unifi.md</guid>
-    <pubDate>Fri, 04 Sep 2026 00:00:00 GMT</pubDate>
-    <description>The 48 hours ending September 4, 2026 are defined by three simultaneous structural shifts in how agents operate, persist, and surface their authority to users. ChatGPT/OpenAI delivers its most consequential interaction-model event of 2026 w</description>
-    <category>Claude</category>
-    <category>ChatGPT</category>
-    <category>Gemini</category>
-    <category>Copilot</category>
-    <category>Grok</category>
-    <category>Perplexity</category>
-    <category>Trust &amp; Safety</category>
-    <category>Memory &amp; Context</category>
   </item>
 </channel>
 </rss>
