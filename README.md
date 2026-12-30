@@ -229,6 +229,7 @@ _Briefings are added automatically as they are generated._
 *   [2026-12-25 - Agents Get Goal Coaches, Scrollable Overlays, and Holiday Headroom](briefings/2026-12-ai-finds-its-surfaces/2026-12-25-agents-get-goal-coaches-scrollable-overlays-and-holiday-head.md)
 *   [2026-12-28 - Clouds Clear, Then Cryptography Walls Go Up](briefings/2026-12-ai-finds-its-surfaces/2026-12-28-clouds-clear-then-cryptography-walls-go-up.md)
 *   [2026-12-29 - Trust Breaks, Then the Category Rebuilds It](briefings/2026-12-ai-finds-its-surfaces/2026-12-29-trust-breaks-then-the-category-rebuilds-it.md)
+*   [2026-12-30 - Trust Crumbles Twice, Then the Category Ships Anyway](briefings/2026-12-ai-finds-its-surfaces/2026-12-30-trust-crumbles-twice-then-the-category-ships-anyway.md)
 
 ## Monthly Management Summaries
 
