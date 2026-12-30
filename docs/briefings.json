@@ -1,6 +1,26 @@
 {
-  "updated": "2026-12-29T15:45:55Z",
+  "updated": "2026-12-30T15:01:04Z",
   "briefings": [
+    {
+      "date": "2026-12-30",
+      "title": "Trust Crumbles Twice, Then the Category Ships Anyway",
+      "path": "briefings/2026-12-ai-finds-its-surfaces/2026-12-30-trust-crumbles-twice-then-the-category-ships-anyway.md",
+      "month_theme": "Ai Finds Its Surfaces",
+      "month_key": "2026-12",
+      "excerpt": "The 48 hours ending December 30, 2026 are defined by a category whose trust architecture is under sustained attack from two directions simultaneously — Anthropic discovering that the December 29 \"clean\" update to Claude Desktop was not clea",
+      "products": [
+        "Claude",
+        "ChatGPT",
+        "Gemini",
+        "Copilot",
+        "Grok",
+        "Perplexity"
+      ],
+      "themes": [
+        "Trust & Safety",
+        "Agentic Workflows"
+      ]
+    },
     {
       "date": "2026-12-29",
       "title": "Trust Breaks, Then the Category Rebuilds It",
