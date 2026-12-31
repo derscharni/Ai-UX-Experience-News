@@ -1,6 +1,26 @@
 {
-  "updated": "2026-12-30T15:01:04Z",
+  "updated": "2026-12-31T15:15:05Z",
   "briefings": [
+    {
+      "date": "2026-12-31",
+      "title": "The Year Ends With a Fingerprinting Sequel, a Legislative Reckoning, and an Agent Everywhere",
+      "path": "briefings/2026-12-ai-finds-its-surfaces/2026-12-31-the-year-ends-with-a-fingerprinting-sequel-a-legislative-rec.md",
+      "month_theme": "Ai Finds Its Surfaces",
+      "month_key": "2026-12",
+      "excerpt": "— and welcome to the last briefing of 2026. The 48 hours ending December 31, 2026 are defined by a category whose trust crisis is deepening even as its agentic ambitions reach their most expansive point of the year: Anthropic entering New Y",
+      "products": [
+        "Claude",
+        "ChatGPT",
+        "Gemini",
+        "Copilot",
+        "Grok",
+        "Perplexity"
+      ],
+      "themes": [
+        "Trust & Safety",
+        "Agentic Workflows"
+      ]
+    },
     {
       "date": "2026-12-30",
       "title": "Trust Crumbles Twice, Then the Category Ships Anyway",

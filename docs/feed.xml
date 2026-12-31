@@ -5,8 +5,23 @@
   <link>https://derscharni.github.io/Ai-UX-Experience-News/</link>
   <description>Daily briefings tracking UX and interaction design across the leading AI agents.</description>
   <language>en</language>
-  <lastBuildDate>Wed, 30 Dec 2026 15:01:04 GMT</lastBuildDate>
-  <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
+  <lastBuildDate>Thu, 31 Dec 2026 15:15:05 GMT</lastBuildDate>
+  <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+  <item>
+    <title>The Year Ends With a Fingerprinting Sequel, a Legislative Reckoning, and an Agent Everywhere</title>
+    <link>https://derscharni.github.io/Ai-UX-Experience-News/#briefings%2F2026-12-ai-finds-its-surfaces%2F2026-12-31-the-year-ends-with-a-fingerprinting-sequel-a-legislative-rec.md</link>
+    <guid isPermaLink="true">https://derscharni.github.io/Ai-UX-Experience-News/#briefings%2F2026-12-ai-finds-its-surfaces%2F2026-12-31-the-year-ends-with-a-fingerprinting-sequel-a-legislative-rec.md</guid>
+    <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+    <description>— and welcome to the last briefing of 2026. The 48 hours ending December 31, 2026 are defined by a category whose trust crisis is deepening even as its agentic ambitions reach their most expansive point of the year: Anthropic entering New Y</description>
+    <category>Claude</category>
+    <category>ChatGPT</category>
+    <category>Gemini</category>
+    <category>Copilot</category>
+    <category>Grok</category>
+    <category>Perplexity</category>
+    <category>Trust &amp; Safety</category>
+    <category>Agentic Workflows</category>
+  </item>
   <item>
     <title>Trust Crumbles Twice, Then the Category Ships Anyway</title>
     <link>https://derscharni.github.io/Ai-UX-Experience-News/#briefings%2F2026-12-ai-finds-its-surfaces%2F2026-12-30-trust-crumbles-twice-then-the-category-ships-anyway.md</link>
@@ -891,21 +906,6 @@
     <category>Perplexity</category>
     <category>Enterprise &amp; Governance</category>
     <category>Trust &amp; Safety</category>
-  </item>
-  <item>
-    <title>WebMCP, Containment Escapes, and the Permission Frontier</title>
-    <link>https://derscharni.github.io/Ai-UX-Experience-News/#briefings%2F2026-09-the-seams-collapse%2F2026-09-08-webmcp-containment-escapes-and-the-permission-frontier.md</link>
-    <guid isPermaLink="true">https://derscharni.github.io/Ai-UX-Experience-News/#briefings%2F2026-09-the-seams-collapse%2F2026-09-08-webmcp-containment-escapes-and-the-permission-frontier.md</guid>
-    <pubDate>Tue, 08 Sep 2026 00:00:00 GMT</pubDate>
-    <description>The 48 hours ending September 8, 2026 are defined by a single, clarifying pressure front across every major agentic platform: as autonomous agents gain broader browser access, deeper tool authority, and more permissive default modes, every </description>
-    <category>Claude</category>
-    <category>ChatGPT</category>
-    <category>Gemini</category>
-    <category>Copilot</category>
-    <category>Grok</category>
-    <category>Perplexity</category>
-    <category>Trust &amp; Safety</category>
-    <category>Browser &amp; Computer Use</category>
   </item>
 </channel>
 </rss>
