@@ -1,6 +1,26 @@
 {
-  "updated": "2026-12-31T15:15:05Z",
+  "updated": "2027-01-01T15:45:27Z",
   "briefings": [
+    {
+      "date": "2027-01-01",
+      "title": "New Year Brings New Defaults, Deprecated Controls, and Grok 5",
+      "path": "briefings/2027-01-the-hardening-of-default-delegation/2027-01-01-new-year-brings-new-defaults-deprecated-controls-and-grok-5.md",
+      "month_theme": "The Hardening Of Default Delegation",
+      "month_key": "2027-01",
+      "excerpt": "and welcome to the first briefing of 2027. The 48 hours opening the new year are defined by a category simultaneously shedding old interaction primitives and hardening its default-delegation footprint: Anthropic announcing that the Claude C",
+      "products": [
+        "Claude",
+        "ChatGPT",
+        "Gemini",
+        "Copilot",
+        "Grok",
+        "Perplexity"
+      ],
+      "themes": [
+        "Trust & Safety",
+        "Agentic Workflows"
+      ]
+    },
     {
       "date": "2026-12-31",
       "title": "The Year Ends With a Fingerprinting Sequel, a Legislative Reckoning, and an Agent Everywhere",

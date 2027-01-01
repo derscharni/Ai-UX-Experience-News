@@ -5,8 +5,23 @@
   <link>https://derscharni.github.io/Ai-UX-Experience-News/</link>
   <description>Daily briefings tracking UX and interaction design across the leading AI agents.</description>
   <language>en</language>
-  <lastBuildDate>Thu, 31 Dec 2026 15:15:05 GMT</lastBuildDate>
-  <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+  <lastBuildDate>Fri, 01 Jan 2027 15:45:27 GMT</lastBuildDate>
+  <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+  <item>
+    <title>New Year Brings New Defaults, Deprecated Controls, and Grok 5</title>
+    <link>https://derscharni.github.io/Ai-UX-Experience-News/#briefings%2F2027-01-the-hardening-of-default-delegation%2F2027-01-01-new-year-brings-new-defaults-deprecated-controls-and-grok-5.md</link>
+    <guid isPermaLink="true">https://derscharni.github.io/Ai-UX-Experience-News/#briefings%2F2027-01-the-hardening-of-default-delegation%2F2027-01-01-new-year-brings-new-defaults-deprecated-controls-and-grok-5.md</guid>
+    <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+    <description>and welcome to the first briefing of 2027. The 48 hours opening the new year are defined by a category simultaneously shedding old interaction primitives and hardening its default-delegation footprint: Anthropic announcing that the Claude C</description>
+    <category>Claude</category>
+    <category>ChatGPT</category>
+    <category>Gemini</category>
+    <category>Copilot</category>
+    <category>Grok</category>
+    <category>Perplexity</category>
+    <category>Trust &amp; Safety</category>
+    <category>Agentic Workflows</category>
+  </item>
   <item>
     <title>The Year Ends With a Fingerprinting Sequel, a Legislative Reckoning, and an Agent Everywhere</title>
     <link>https://derscharni.github.io/Ai-UX-Experience-News/#briefings%2F2026-12-ai-finds-its-surfaces%2F2026-12-31-the-year-ends-with-a-fingerprinting-sequel-a-legislative-rec.md</link>
@@ -891,21 +906,6 @@
     <category>Perplexity</category>
     <category>Trust &amp; Safety</category>
     <category>Enterprise &amp; Governance</category>
-  </item>
-  <item>
-    <title>Live Voice, Domain Fences, and the Ambient Delegation Layer</title>
-    <link>https://derscharni.github.io/Ai-UX-Experience-News/#briefings%2F2026-09-the-seams-collapse%2F2026-09-09-live-voice-domain-fences-and-the-ambient-delegation-layer.md</link>
-    <guid isPermaLink="true">https://derscharni.github.io/Ai-UX-Experience-News/#briefings%2F2026-09-the-seams-collapse%2F2026-09-09-live-voice-domain-fences-and-the-ambient-delegation-layer.md</guid>
-    <pubDate>Wed, 09 Sep 2026 00:00:00 GMT</pubDate>
-    <description>The 48 hours ending September 9, 2026 are shaped by four simultaneous fronts that together mark a decisive expansion of the agentic surface — and a corresponding tightening of the governance primitives required to keep it deployable. Google</description>
-    <category>Claude</category>
-    <category>ChatGPT</category>
-    <category>Gemini</category>
-    <category>Copilot</category>
-    <category>Grok</category>
-    <category>Perplexity</category>
-    <category>Enterprise &amp; Governance</category>
-    <category>Trust &amp; Safety</category>
   </item>
 </channel>
 </rss>
