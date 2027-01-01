@@ -250,6 +250,8 @@ To provide a high-level overview of the most significant themes and shifts in th
 
 *   [**November 2026 Summary**](summary-2026-11.md): Details the industry-wide consolidation around graduated-authority agent governance, the default-on reckoning that reframed design from enabling capabilities to containing and auditing them, and the emergence of legibility-first trust architectures built into agent authority structures before—rather than after—production deployment.
 
+*   [**December 2026 Summary**](summary-2026-12.md): Details the collapse of the agent-to-user transparency gap into a harder platform-layer governance reckoning, as ambient agentic surfaces saturated every device class while simultaneous regulatory, adversarial, and architectural pressures exposed that consent design, trust infrastructure, and oversight mechanisms had not scaled to match the speed of the category's own ambient expansion.
+
 
 ## Automation
 
