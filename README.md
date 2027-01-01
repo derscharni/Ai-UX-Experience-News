@@ -232,6 +232,9 @@ _Briefings are added automatically as they are generated._
 *   [2026-12-30 - Trust Crumbles Twice, Then the Category Ships Anyway](briefings/2026-12-ai-finds-its-surfaces/2026-12-30-trust-crumbles-twice-then-the-category-ships-anyway.md)
 *   [2026-12-31 - The Year Ends With a Fingerprinting Sequel, a Legislative Reckoning, and an Agent Everywhere](briefings/2026-12-ai-finds-its-surfaces/2026-12-31-the-year-ends-with-a-fingerprinting-sequel-a-legislative-rec.md)
 
+### January 2027 — *The Hardening of Default Delegation* (`briefings/2027-01-the-hardening-of-default-delegation/`)
+*   [2027-01-01 - New Year Brings New Defaults, Deprecated Controls, and Grok 5](briefings/2027-01-the-hardening-of-default-delegation/2027-01-01-new-year-brings-new-defaults-deprecated-controls-and-grok-5.md)
+
 ## Monthly Management Summaries
 
 To provide a high-level overview of the most significant themes and shifts in the agentic ecosystem, concise management summaries (1-2 pages) are available at the top level of this repository. These documents synthesize the daily briefings to highlight the macro trends shaping the future of human-computer interaction.
